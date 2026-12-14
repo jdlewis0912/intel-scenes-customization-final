@@ -1,0 +1,3 @@
+Experiment,Configuration,Model Key,Best Epoch,Validation Loss,Validation Top-1,Validation Top-5,Validation Macro-F1,Total Parameters,Model Size (MB),Mean Latency (ms),Training Time (min)
+Layer,With ResidualConv + SE,CustomNet Control,2,0.5915597145713632,0.7991452991452992,0.9971509971509972,0.8001632690429688,136027,0.5212783813476562,5.83628333794574,6.287605781666935
+Layer,Without ResidualConv + SE,Ablation Layer Without ResidualConv + SE,2,0.6134928568475946,0.7763532763532763,0.9971509971509972,0.7746050953865051,135446,0.5190620422363281,2.706070003720621,6.075436453334987

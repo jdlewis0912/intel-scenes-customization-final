@@ -1,0 +1,6 @@
+Model,Total Parameters,Trainable Parameters,Output Shape
+Baseline CNN,98454,98454,"(2, 6)"
+Augmented CNN,98454,98454,"(2, 6)"
+Transfer Frozen,1524006,596998,"(2, 6)"
+Transfer Fine-Tuned,1524006,1524006,"(2, 6)"
+CustomNet,136027,136027,"(2, 6)"

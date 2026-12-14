@@ -1,0 +1,2 @@
+Recommended Model,Validation Macro-F1,Test Accuracy,Test Macro-F1,Accuracy Improvement (pp),Macro-F1 Improvement (pp),Fastest Model,Smallest Model,Exported Model Size (MB)
+Transfer Fine-Tuned,0.9379672408103943,0.9279038718291055,0.9293988347053528,14.652870493991987,14.994955062866211,Augmented CNN,Baseline CNN,6.272329330444336

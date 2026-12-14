@@ -1,0 +1,28 @@
+{
+    "model_name": "Transfer Fine-Tuned",
+    "class_names": [
+        "buildings",
+        "forest",
+        "glacier",
+        "mountain",
+        "sea",
+        "street"
+    ],
+    "image_size": 224,
+    "resize_size": 256,
+    "center_crop": 224,
+    "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "validation_macro_f1": 0.9379672408103943,
+    "test_accuracy": 0.9279038718291055,
+    "test_macro_f1": 0.9293988347053528,
+    "exported_size_mb": 6.272329330444336
+}

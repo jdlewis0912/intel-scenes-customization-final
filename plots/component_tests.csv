@@ -1,0 +1,9 @@
+Component,Verification,Status
+Swish,Gradcheck and learnable beta,PASSED
+HardSwish,Custom backward gradcheck and reference comparison,PASSED
+ResidualConv,Shape preservation and gradients,PASSED
+SqueezeExcite2d,Shape preservation and gradients,PASSED
+LabelSmoothingCrossEntropy,Finite gradients and reference comparison,PASSED
+FocalLossMulticlass,Finite gradients and reference comparison,PASSED
+MacroF1Meter,Scikit-learn comparison,PASSED
+TopKAccuracy,Accuracy and Top-5 verification,PASSED
